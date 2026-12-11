@@ -1,0 +1,26 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# API keys and secrets
+.env
+.streamlit/secrets.toml
+
+# Private documents
+data/raw/
+data/processed/
+*.pdf
+extracted_document.txt
+
+# VS Code settings
+.vscode/
+
+# Testing cache
+.pytest_cache/
+
+# Temporary files
+*.log

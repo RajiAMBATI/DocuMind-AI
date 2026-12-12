@@ -24,3 +24,4 @@ extracted_document.txt
 
 # Temporary files
 *.log
+document_chunks.json

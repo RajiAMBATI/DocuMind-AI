@@ -101,3 +101,48 @@ Raji Ambati
 ## Project Status
 
 Under active development.
+
+## Day 2 - Text Preprocessing and Chunking
+
+### Implemented Features
+
+- Unicode text normalization
+- Whitespace cleaning
+- Word-based tokenization
+- Fixed-size text chunking
+- Configurable chunk overlap
+- Page-level metadata preservation
+- JSON dataset generation
+- Interactive chunk explorer
+- Automated preprocessing tests
+
+### Default Chunking Configuration
+
+| Parameter     | Value     |
+| ------------- | --------- |
+| Chunk size    | 100 words |
+| Chunk overlap | 20 words  |
+| Step size     | 80 words  |
+| Output format | JSON      |
+
+### Processing Pipeline
+
+PDF Upload -> Text Extraction -> Text Cleaning
+-> Tokenization -> Chunking -> JSON Dataset
+
+### Current Version
+
+v0.3.0
+
+### Limitations
+
+Chunking is currently word-based and page-wise.
+Model-specific tokenization, semantic chunking,
+embeddings and vector retrieval are planned.
+
+### Upcoming Features
+
+- Sentence Transformer embeddings
+- Cosine similarity
+- Semantic search
+- Qdrant vector database
